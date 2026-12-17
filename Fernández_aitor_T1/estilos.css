@@ -1,0 +1,42 @@
+body {
+    background-color: #f4ede4;
+    color: #2b1d14;
+    font-family: Verdana, sans-serif;
+    font-size: 16px;
+}
+
+h1, nav {
+    text-align: center;
+}
+
+h1 {
+    color: #6f4e37;
+}
+
+a {
+    color: #8b4513;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #6f4e37;
+    padding: 6px;
+}
+
+.destacado {
+    background-color: #ffe08a;
+}
+
+.origen {
+    color: #b5651d;
+    font-style: italic;
+}
+
+#arriba {
+    font-size: 32px;
+}
